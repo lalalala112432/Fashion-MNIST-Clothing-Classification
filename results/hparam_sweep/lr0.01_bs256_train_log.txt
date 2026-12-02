@@ -1,0 +1,46 @@
+Conv2d      output shape: torch.Size([1, 6, 28, 28])
+Sigmoid     output shape: torch.Size([1, 6, 28, 28])
+AvgPool2d   output shape: torch.Size([1, 6, 14, 14])
+Conv2d      output shape: torch.Size([1, 16, 10, 10])
+Sigmoid     output shape: torch.Size([1, 16, 10, 10])
+AvgPool2d   output shape: torch.Size([1, 16, 5, 5])
+Flatten     output shape: torch.Size([1, 400])
+Linear      output shape: torch.Size([1, 120])
+Sigmoid     output shape: torch.Size([1, 120])
+Linear      output shape: torch.Size([1, 84])
+Sigmoid     output shape: torch.Size([1, 84])
+Linear      output shape: torch.Size([1, 10])
+/usr/local/lib/python3.12/dist-packages/torch/cuda/__init__.py:182: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
+  return torch._C._cuda_getDeviceCount() > 0
+Epoch:01 train_loss: 0.8590, train_acc: 0.6738, test_acc: 0.8013
+Epoch:02 train_loss: 0.4534, train_acc: 0.8292, test_acc: 0.8441
+Epoch:03 train_loss: 0.3857, train_acc: 0.8571, test_acc: 0.8587
+Epoch:04 train_loss: 0.3511, train_acc: 0.8691, test_acc: 0.8628
+Epoch:05 train_loss: 0.3251, train_acc: 0.8786, test_acc: 0.8620
+Epoch:06 train_loss: 0.3075, train_acc: 0.8855, test_acc: 0.8777
+Epoch:07 train_loss: 0.2956, train_acc: 0.8890, test_acc: 0.8760
+Epoch:08 train_loss: 0.2837, train_acc: 0.8946, test_acc: 0.8834
+Epoch:09 train_loss: 0.2777, train_acc: 0.8961, test_acc: 0.8764
+Epoch:10 train_loss: 0.2738, train_acc: 0.8966, test_acc: 0.8863
+Epoch:11 train_loss: 0.2617, train_acc: 0.9019, test_acc: 0.8802
+Epoch:12 train_loss: 0.2586, train_acc: 0.9031, test_acc: 0.8889
+Epoch:13 train_loss: 0.2485, train_acc: 0.9068, test_acc: 0.8890
+Epoch:14 train_loss: 0.2462, train_acc: 0.9074, test_acc: 0.8912
+Epoch:15 train_loss: 0.2434, train_acc: 0.9078, test_acc: 0.8945
+Epoch:16 train_loss: 0.2354, train_acc: 0.9102, test_acc: 0.8857
+Epoch:17 train_loss: 0.2392, train_acc: 0.9087, test_acc: 0.8982
+Epoch:18 train_loss: 0.2313, train_acc: 0.9110, test_acc: 0.8982
+Epoch:19 train_loss: 0.2182, train_acc: 0.9164, test_acc: 0.8985
+Epoch:20 train_loss: 0.2200, train_acc: 0.9162, test_acc: 0.8983
+Epoch:21 train_loss: 0.2187, train_acc: 0.9168, test_acc: 0.8996
+Epoch:22 train_loss: 0.2113, train_acc: 0.9201, test_acc: 0.9014
+Epoch:23 train_loss: 0.2053, train_acc: 0.9223, test_acc: 0.8911
+Epoch:24 train_loss: 0.2084, train_acc: 0.9202, test_acc: 0.8971
+Epoch:25 train_loss: 0.1990, train_acc: 0.9226, test_acc: 0.8993
+Epoch:26 train_loss: 0.1990, train_acc: 0.9238, test_acc: 0.8978
+Epoch:27 train_loss: 0.1971, train_acc: 0.9251, test_acc: 0.9010
+Epoch:28 train_loss: 0.1916, train_acc: 0.9267, test_acc: 0.8973
+Epoch:29 train_loss: 0.1866, train_acc: 0.9284, test_acc: 0.8963
+Epoch:30 train_loss: 0.1857, train_acc: 0.9296, test_acc: 0.9019
+real label: 3
+predict label: tensor([3])
