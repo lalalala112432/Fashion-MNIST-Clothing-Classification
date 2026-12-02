@@ -1,0 +1,10 @@
+{
+    "epochs": 30,
+    "lr": 0.003,
+    "batch_size": 128,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "train_loss": 0.1642,
+    "train_acc": 0.938,
+    "test_acc": 0.9029
+}
